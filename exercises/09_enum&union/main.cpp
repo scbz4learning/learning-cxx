@@ -36,7 +36,17 @@ ColorEnum convert_by_pun(Color c) {
     };
 
     TypePun pun;
+    
     // TODO: 补全类型双关转换
+    if (c == Color::Red) {
+        pun.e = ColorEnum::COLOR_RED;
+    } else if (c == Color::Green) {
+        pun.e = ColorEnum::COLOR_GREEN;
+    } else if (c == Color::Yellow) {
+        pun.e = ColorEnum::COLOR_YELLOW;
+    } else if (c == Color::Blue) {
+        pun.e = ColorEnum::COLOR_BLUE;
+    }
 
     return pun.e;
 }
